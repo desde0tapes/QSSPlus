@@ -1,6 +1,7 @@
 # QSSPlus
 
-<img width="1018" height="560" alt="45312_Strawberry_Mhgaewhaehea4h" src="https://github.com/user-attachments/assets/aa0c345d-4aae-4c72-b322-c8e2d92f9c03" />
+<img width="869" height="587" alt="oijgai3j4ig3h" src="https://github.com/user-attachments/assets/7227dcdc-3998-4d13-a70b-f8ad5f776156" />
+
 
 
 
